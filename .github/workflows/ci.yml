@@ -1,4 +1,4 @@
-name: CI
+name: Node.js CI
 
 on: [push]
 
@@ -10,5 +10,13 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
       
-      - name: List files
-        run: ls -la
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 16
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run tests
+        run: npm test
