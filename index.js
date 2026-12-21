@@ -1,1 +1,4 @@
-console.log('Hello, Github Actions!');
+function sum(a, b) {
+	return a + b;
+}
+module.exports = sum;

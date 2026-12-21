@@ -4,8 +4,11 @@
     "description": "Demo project",
     "main": "index.js",
     "scripts": {
-        "test": "echo \"Running tests...\" && exit 0"
+		"test": "jest"
     },
+	"dependencies": {
+		"jest": "^29.7.0"
+	}
     "keywords": [],
     "author": "",
     "license": "ISC"
